@@ -1,5 +1,4 @@
-[index.html.html](https://github.com/user-attachments/files/36788310/index.html.html)
-<!DOCTYPE html>
+
 <html lang="id">
 <head>
   <meta charset="UTF-8" />
